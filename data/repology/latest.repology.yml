@@ -143,6 +143,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: cargo-seek
+  visiblename: cargo-seek
+  version: 0.2.0
+  origversion: null
+  status: newest
+  summary: Terminal user interface for searching, adding and installing cargo crates
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: cargo-seek
   visiblename: cargo-seek

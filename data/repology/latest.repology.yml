@@ -50,6 +50,32 @@
     - omni+alpine@hack.org
   licenses:
     - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: cargo-seek
+  binname: cargo-seek
+  visiblename: cargo-seek
+  version: 0.2.0
+  origversion: 0.2.0-r1
+  status: newest
+  summary: TUI for searching, adding and installing cargo crates
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: cargo-seek
+  binname: cargo-seek-doc
+  visiblename: cargo-seek-doc
+  version: 0.2.0
+  origversion: 0.2.0-r1
+  status: newest
+  summary: TUI for searching, adding and installing cargo crates (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: community
   srcname: cargo-seek

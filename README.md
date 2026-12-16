@@ -46,12 +46,12 @@ Total: **6,748** lines of code across **46** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last180d | 2026-06-18 | 1 | 0 | 3 | 0 | 5 | 31 |
-| 360d | 2025-12-20 | 1 | 0 | 3 | 0 | 5 | 36 |
-| last720d | 2024-12-25 | 2 | 2 | 3 | 4 | 6 | 85 |
+| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-17 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last180d | 2026-06-19 | 1 | 0 | 3 | 0 | 5 | 31 |
+| 360d | 2025-12-21 | 1 | 0 | 3 | 0 | 5 | 36 |
+| last720d | 2024-12-26 | 2 | 2 | 3 | 4 | 6 | 85 |
 
 ## Release assets
 
@@ -64,15 +64,6 @@ Total: **6,748** lines of code across **46** files in the top 5 languages.
 | [cargo-seek-v0.2.0-windows-arm64.tar.gz](https://github.com/tareqimbasher/cargo-seek/releases/download/v0.2.0/cargo-seek-v0.2.0-windows-arm64.tar.gz) | 2.0 MiB | `native/win/arm64` |
 | [cargo-seek-v0.2.0-windows-x86_64.tar.gz](https://github.com/tareqimbasher/cargo-seek/releases/download/v0.2.0/cargo-seek-v0.2.0-windows-x86_64.tar.gz) | 2.1 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **16** distros on [repology.org](https://repology.org/project/cargo-seek). **8** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.2.0` | ✅ latest |
-| Alpine edge | `0.2.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for cargo-seek lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cargo-seek` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -82,4 +73,4 @@ Install metadata for cargo-seek lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T18:58:03Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:24:38Z._
